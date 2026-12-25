@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Run pilot on SMD",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/pilot2.py",
+      "args": ["data/OmniAnomaly/ServerMachineDataset", "out"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "env": {"OMP_NUM_THREADS": "2", "OPENBLAS_NUM_THREADS": "2"}
+    },
+    {
+      "name": "2a. Build concept figure",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/figs.py",
+      "args": ["out", "out/figs"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "2b. Build result figures",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/figs2.py",
+      "args": ["out", "out/figs2"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "meta": [
+    [
+      "1-1",
+      28479,
+      8,
+      2694
+    ],
+    [
+      "1-2",
+      23694,
+      10,
+      542
+    ],
+    [
+      "1-3",
+      23703,
+      12,
+      817
+    ],
+    [
+      "1-4",
+      23707,
+      12,
+      720
+    ],
+    [
+      "1-5",
+      23706,
+      7,
+      100
+    ],
+    [
+      "1-6",
+      23689,
+      30,
+      3708
+    ],
+    [
+      "1-7",
+      23697,
+      13,
+      2398
+    ],
+    [
+      "1-8",
+      23699,
+      20,
+      763
+    ],
+    [
+      "2-1",
+      23694,
+      13,
+      1170
+    ],
+    [
+      "2-2",
+      23700,
+      11,
+      2833
+    ],
+    [
+      "2-3",
+      23689,
+      10,
+      269
+    ],
+    [
+      "2-4",
+      23689,
+      20,
+      1694
+    ],
+    [
+      "2-5",
+      23689,
+      21,
+      980
+    ],
+    [
+      "2-6",
+      28743,
+      8,
+      424
+    ],
+    [
+      "2-7",
+      23696,
+      20,
+      417
+    ],
+    [
+      "2-8",
+      23703,
+      1,
+      161
+    ],
+    [
+      "2-9",
+      28722,
+      10,
+      1755
+    ],
+    [
+      "3-1",
+      28700,
+      4,
+      308
+    ],
+    [
+      "3-2",
+      23703,
+      10,
+      1109
+    ],
+    [
+      "3-3",
+      23703,
+      26,
+      632
+    ],
+    [
+      "3-4",
+      23687,
+      8,
+      977
+    ],
+    [
+      "3-5",
+      23691,
+      11,
+      426
+    ],
+    [
+      "3-6",
+      28726,
+      11,
+      1194
+    ],
+    [
+      "3-7",
+      28705,
+      5,
+      434
+    ],
+    [
+      "3-8",
+      28704,
+      6,
+      1371
+    ],
+    [
+      "3-9",
+      28713,
+      4,
+      303
+    ],
+    [
+      "3-10",
+      23693,
+      13,
+      1047
+    ],
+    [
+      "3-11",
+      28696,
+      3,
+      198
+    ]
+  ],
+  "cost": {
+    "PCA-recon": {
+      "head_us": 0.29035869713425894,
+      "total_us": 0.4265100858607097,
+      "throughput_kpts": 2344.610439825757
+    },
+    "Grad-boosting": {
+      "head_us": 33.58310309728008,
+      "total_us": 33.719254486006534,
+      "throughput_kpts": 29.656646187566196
+    },
+    "Matrix-profile": {
+      "head_us": 16.042878377520115,
+      "total_us": 16.179029766246565,
+      "throughput_kpts": 61.80840349810382
+    },
+    "EWMA": {
+      "head_us": 0.15039651720981184,
+      "total_us": 0.28654790593626256,
+      "throughput_kpts": 3489.817860411906
+    },
+    "_projection_us": 0.13615138872645074
+  },
+  "table": [
+    {
+      "det": "PCA-recon",
+      "mean_lead": 54.8,
+      "detect": 48.6,
+      "early": 10.1,
+      "fa": 0.99,
+      "eew": 5.54,
+      "aulfa": 3.76,
+      "head_us": 0.29,
+      "total_us": 0.43,
+      "cne": 12.98,
+      "kpts": 2345,
+      "f1": 0.449,
+      "paf1": 0.884,
+      "prauc": 0.4
+    },
+    {
+      "det": "Grad-boosting",
+      "mean_lead": 51.3,
+      "detect": 60.9,
+      "early": 10.4,
+      "fa": 0.778,
+      "eew": 5.33,
+      "aulfa": 3.99,
+      "head_us": 33.58,
+      "total_us": 33.72,
+      "cne": 0.16,
+      "kpts": 30,
+      "f1": 0.45,
+      "paf1": 0.926,
+      "prauc": 0.41
+    },
+    {
+      "det": "Matrix-profile",
+      "mean_lead": 62.6,
+      "detect": 24.8,
+      "early": 4.9,
+      "fa": 0.942,
+      "eew": 3.06,
+      "aulfa": 2.27,
+      "head_us": 16.04,
+      "total_us": 16.18,
+      "cne": 0.19,
+      "kpts": 62,
+      "f1": 0.261,
+      "paf1": 0.714,
+      "prauc": 0.183
+    },
+    {
+      "det": "EWMA",
+      "mean_lead": 49.1,
+      "detect": 68.8,
+      "early": 11.9,
+      "fa": 0.74,
+      "eew": 5.85,
+      "aulfa": 4.47,
+      "head_us": 0.15,
+      "total_us": 0.29,
+      "cne": 20.42,
+      "kpts": 3490,
+      "f1": 0.433,
+      "paf1": 0.923,
+      "prauc": 0.396
+    }
+  ],
+  "accuracy": {
+    "PCA-recon": {
+      "f1": 0.44882748567521374,
+      "paf1": 0.8836382342859032,
+      "prauc": 0.3997008651030224
+    },
+    "Grad-boosting": {
+      "f1": 0.44954526395656763,
+      "paf1": 0.9264360183989867,
+      "prauc": 0.4100314551361239
+    },
+    "Matrix-profile": {
+      "f1": 0.26097639990492266,
+      "paf1": 0.7137436998004352,
+      "prauc": 0.18326538974257178
+    },
+    "EWMA": {
+      "f1": 0.4325872448049596,
+      "paf1": 0.9233276022699491,
+      "prauc": 0.3956247103187277
+    }
+  },
+  "bootstrap": {
+    "PCA-recon": {
+      "eew_ci": [
+        2.9,
+        9.06
+      ],
+      "detect_ci": [
+        34.8,
+        63.1
+      ],
+      "cne_ci": [
+        6.8,
+        21.23
+      ]
+    },
+    "Grad-boosting": {
+      "eew_ci": [
+        2.71,
+        8.62
+      ],
+      "detect_ci": [
+        46.1,
+        74.5
+      ],
+      "cne_ci": [
+        0.08,
+        0.26
+      ]
+    },
+    "Matrix-profile": {
+      "eew_ci": [
+        1.46,
+        4.87
+      ],
+      "detect_ci": [
+        18.4,
+        32.4
+      ],
+      "cne_ci": [
+        0.09,
+        0.3
+      ]
+    },
+    "EWMA": {
+      "eew_ci": [
+        3.01,
+        10.24
+      ],
+      "detect_ci": [
+        54.2,
+        80.9
+      ],
+      "cne_ci": [
+        10.51,
+        35.74
+      ]
+    }
+  },
+  "sensitivity": [
+    {
+      "W": 30,
+      "B": 0.1,
+      "cne": {
+        "PCA-recon": 0.17,
+        "Grad-boosting": 0.01,
+        "Matrix-profile": 0.33,
+        "EWMA": 0.62
+      },
+      "rank": [
+        "EWMA",
+        "Matrix-profile",
+        "PCA-recon",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 30,
+      "B": 1.0,
+      "cne": {
+        "PCA-recon": 1.32,
+        "Grad-boosting": 0.01,
+        "Matrix-profile": 0.02,
+        "EWMA": 1.27
+      },
+      "rank": [
+        "PCA-recon",
+        "EWMA",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 30,
+      "B": 5.0,
+      "cne": {
+        "PCA-recon": 4.45,
+        "Grad-boosting": 0.05,
+        "Matrix-profile": 0.09,
+        "EWMA": 4.7
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 60,
+      "B": 0.1,
+      "cne": {
+        "PCA-recon": 0.57,
+        "Grad-boosting": 0.02,
+        "Matrix-profile": 0.99,
+        "EWMA": 2.36
+      },
+      "rank": [
+        "EWMA",
+        "Matrix-profile",
+        "PCA-recon",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 60,
+      "B": 1.0,
+      "cne": {
+        "PCA-recon": 4.85,
+        "Grad-boosting": 0.06,
+        "Matrix-profile": 0.06,
+        "EWMA": 7.95
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Grad-boosting",
+        "Matrix-profile"
+      ]
+    },
+    {
+      "W": 60,
+      "B": 5.0,
+      "cne": {
+        "PCA-recon": 14.27,
+        "Grad-boosting": 0.17,
+        "Matrix-profile": 0.38,
+        "EWMA": 17.17
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 120,
+      "B": 0.1,
+      "cne": {
+        "PCA-recon": 4.16,
+        "Grad-boosting": 0.06,
+        "Matrix-profile": 2.52,
+        "EWMA": 8.32
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 120,
+      "B": 1.0,
+      "cne": {
+        "PCA-recon": 12.98,
+        "Grad-boosting": 0.16,
+        "Matrix-profile": 0.19,
+        "EWMA": 20.42
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 120,
+      "B": 5.0,
+      "cne": {
+        "PCA-recon": 29.97,
+        "Grad-boosting": 0.44,
+        "Matrix-profile": 0.98,
+        "EWMA": 51.58
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 240,
+      "B": 0.1,
+      "cne": {
+        "PCA-recon": 9.72,
+        "Grad-boosting": 0.12,
+        "Matrix-profile": 6.45,
+        "EWMA": 20.78
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 240,
+      "B": 1.0,
+      "cne": {
+        "PCA-recon": 29.45,
+        "Grad-boosting": 0.48,
+        "Matrix-profile": 0.89,
+        "EWMA": 62.46
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    },
+    {
+      "W": 240,
+      "B": 5.0,
+      "cne": {
+        "PCA-recon": 77.95,
+        "Grad-boosting": 1.32,
+        "Matrix-profile": 3.24,
+        "EWMA": 168.42
+      },
+      "rank": [
+        "EWMA",
+        "PCA-recon",
+        "Matrix-profile",
+        "Grad-boosting"
+      ]
+    }
+  ],
+  "params": {
+    "K": 10,
+    "LAG": 10,
+    "M": 20,
+    "REF_CAP": 1500,
+    "MP_STRIDE": 2,
+    "ALPHA": 0.1,
+    "W_primary": 120,
+    "B_primary": 1.0
+  }
+}
